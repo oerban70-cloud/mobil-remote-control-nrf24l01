@@ -6,7 +6,7 @@ Joystick di remote dibaca ESP32, dikirim lewat radio NRF24L01
 belok dua motor DC lewat driver L298N.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/qFKxd-NlJh8
 
 ## Komponen
 
